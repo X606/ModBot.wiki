@@ -1,20 +1,20 @@
 # Getting started
 
-Before you can start modding you'll only need Visual Studio if you won't be including custom assets or viewing the game's 'decompiled' code.
+Before you can start modding you'll only need Visual Studio if you won't be including custom assets or viewing the game's "decompiled" code.
 
 1\. [Visual Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)
 
 Visual Studio will be used to write and compile the code of your mod.  
 NOTE: Make sure to include the '.NET Library' package during installation.
 
-2\. [Unity 2017.3](https://unity3d.com/get-unity/download/archive)
+2\. [Unity 2018.3.11](https://unity3d.com/get-unity/download/archive)
 
 You will need to install the same version of Unity that Clone Drone has if you want to include custom assets in your mod (i.e. A custom model, animation, etc.).  
-NOTE: It needs to be the exact version of Unity that Clone Drone uses (2017.3) or the game will crash when trying to import the custom assets.
+NOTE: It needs to be the exact version of Unity that Clone Drone uses (2018.3.11) or the game will crash when trying to import the custom assets.
 
 3\. [dnSpy](https://github.com/0xd4d/dnSpy/releases)
 
-dnSpy is not necessary to make mods, the reason it's included in this list is because it 'decompiles' the game's code so looking up how something is done in the game or getting the name of a private member to use in the Accessor class is made easier.
+dnSpy is not necessary to make mods, the reason it's included in this list is because it "decompiles" the game's code so looking up how something is done in the game or getting the name of a private member to use in the Accessor class is made easier.
 
 ## Setup
 
