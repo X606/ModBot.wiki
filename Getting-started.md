@@ -21,7 +21,6 @@ dnSpy is not necessary to make mods, the reason it's included in this list is be
 Once you are done installing Visual Studio and any other listed program above, you can now start to make a mod.
 
 First, create a new '.NET Framework' project, name it, and click 'OK'
-
 NOTE: You need to select the same .NET Framework version as Clone Drone uses, currently that version is 4.5
 
 ![Create new project preview image](https://cdn.discordapp.com/attachments/418510776215535640/524963150316044308/unknown.png)
