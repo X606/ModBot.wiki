@@ -7,10 +7,10 @@ Before you can start modding you'll only need Visual Studio if you won't be incl
 Visual Studio will be used to write and compile the code of your mod.  
 NOTE: Make sure to include the '.NET Library' package during installation.
 
-2\. [Unity 2018.3.11](https://unity3d.com/get-unity/download/archive)
+2\. [Unity 2018.4.25f1](https://unity3d.com/unity/qa/lts-releases?version=2018.4)
 
 You will need to install the same version of Unity that Clone Drone has if you want to include custom assets in your mod (i.e. A custom model, animation, etc.).  
-NOTE: It needs to be the exact version of Unity that Clone Drone uses (2018.3.11f1) or the game will crash when trying to import the custom assets.
+NOTE: It needs to be the exact version of Unity that Clone Drone uses (2018.4.25f1) or the game will crash when trying to import the custom assets.
 
 3\. [dnSpy](https://github.com/0xd4d/dnSpy/releases)
 
