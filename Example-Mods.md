@@ -1,7 +1,5 @@
 Adds an upgrade that enables mag boots for the character that has the upgrade:
-`c#
-namespace CoolUpgradeMod
-{
+
     [MainModClass]
     public class Main : Mod
     {
@@ -29,7 +27,7 @@ namespace CoolUpgradeMod
             myCoolUpgrade.Description = "It's cool!"; // The description of the upgrade
             myCoolUpgrade.SkillPointCostDefault = 3; // The cost of the upgrade (default 1)
             myCoolUpgrade.UpgradeType = UPGRADE_TYPE; // The UpgradeType of the upgrade
-            myCoolUpgrade.Level = 1; // The level
+            myCoolUpgrade.Level = 1; // The level of the upgrade
             myCoolUpgrade.Requirement = UpgradeManager.Instance.GetUpgrade(UpgradeType.EnergyCapacity, 2); // The first requirement of the upgrade (optional)
             myCoolUpgrade.Requirement2 = UpgradeManager.Instance.GetUpgrade(UpgradeType.AimTime, 2); // The second requirement of the upgrade (optional)
             myCoolUpgrade.Icon = UpgradeManager.Instance.GetUpgrade(UpgradeType.SummonAlly).Icon; // The icon of the upgrade
@@ -48,4 +46,5 @@ namespace CoolUpgradeMod
             }
         }
     }
-`
+
+![Preview](https://cdn.discordapp.com/attachments/526159007442927648/901773750679253022/20211024120623_1.jpg)
