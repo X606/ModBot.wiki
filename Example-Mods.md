@@ -1,5 +1,5 @@
 Adds an upgrade that enables mag boots for the character that has the upgrade:
-`
+`c#
 namespace CoolUpgradeMod
 {
     [MainModClass]
